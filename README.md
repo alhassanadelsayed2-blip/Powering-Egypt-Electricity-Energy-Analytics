@@ -25,7 +25,7 @@ An interactive Power BI dashboard (5 pages) plus an ML Scenario Explorer that an
 
 ## Data
 
-17 datasets from 20 documented sources (IRENA, ERA5-Land reanalysis and others), covering 2016–2024. The data model is a star schema (see the documentation). Two honest notes: monthly consumption is modelled, not measured, and the 2024 renewable generation series is partial (hydro + solar PV only).
+17 datasets from 20 documented sources (IRENA, ERA5-Land reanalysis and others), covering 2016–2024. The data model is a Galaxy schema (fact constellation) modelled in Power BI, with four shared dimensions (Dim_Date, Dim_Year, Dim_Month, Dim_Energy_Source) plus a MANIFEST table and a DAX measures table; SQL Server is storage only (see the documentation). Two honest notes: monthly consumption is modelled, not measured, and the 2024 renewable generation series is partial (hydro + solar PV only).
 
 ## Links
 
